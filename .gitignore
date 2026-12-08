@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables (berisi secret, jangan di-commit)
+.env
+.env.*
+!.env.example
+
+# Build output
+server/dist/
+server/drizzle/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
