@@ -27,11 +27,6 @@ app.use(express.json());
 // Better Auth handles all /api/auth/* routes
 app.all('/api/auth/*splat', toNodeHandler(auth));
 
-// ---- Hook: Isi kategori bawaan saat sign-up ----
-auth.api.getSession; // type reference
-// We'll use a post-signup hook via Better Auth's afterSignUp
-// For simplicity, check on first login if categories exist:
-
 // ---- API Routes (Protected) ----
 app.use('/api/kategori', autentikasiMiddleware, kategoriRoutes);
 app.use('/api/transaksi', autentikasiMiddleware, transaksiRoutes);
